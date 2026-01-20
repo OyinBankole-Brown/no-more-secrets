@@ -1,0 +1,9 @@
+{
+  "AWS Access Key ID": "((?:AKIA|ASIA|AIDA|AROA)[A-Z0-9]{16})",
+  "AWS Secret Access Key": "(?<![A-Za-z0-9/+=])([A-Za-z0-9/+=]{40})(?![A-Za-z0-9/+=])",
+  "Google Cloud API Key": "(AIza[0-9A-Za-z\\-_]{35})",
+  "OpenAI API Key": "(sk-[A-Za-z0-9]{48})",
+  "Stripe API Key": "((?:pk|sk|rk)_(?:live|test)_[0-9a-zA-Z]{24})",
+  "GitHub Token": "(ghp_[a-zA-Z0-9_]{36})",
+  "RSA/SSH Private Key": "(-----BEGIN (?:RSA|OPENSSH|ED25519|DSA|EC) PRIVATE KEY-----)"
+}

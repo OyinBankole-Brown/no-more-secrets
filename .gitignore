@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*$py.class
+test_secrets.txt
+.DS_Store
+.vscode/
